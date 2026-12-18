@@ -73,6 +73,3 @@ The model performance is evaluated using:
 - Evaluate model performance using MAE and R² Score.
 - Learn to upload and manage projects using GitHub.
 
-## Author
-
-Navaneethan S
